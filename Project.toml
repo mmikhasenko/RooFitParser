@@ -1,0 +1,7 @@
+name = "RooFitParser"
+uuid = "d2295aba-6e30-4710-b236-0ec92524a04c"
+authors = ["Mikhail Mikhasenko <mikhail.mikhasenko@cern.ch>"]
+version = "0.1.0"
+
+[deps]
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
