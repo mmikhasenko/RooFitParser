@@ -1,0 +1,1478 @@
+{
+  "_typename" : "RooFitResult",
+  "fUniqueID" : 0,
+  "fBits" : 0,
+  "fName" : "",
+  "fTitle" : "",
+  "_status" : 0,
+  "_covQual" : 3,
+  "_numBadNLL" : 0,
+  "_minNLL" : -64134215.5655332,
+  "_edm" : -2.35343736826454e-185,
+  "_constPars" : {
+    "_typename" : "RooArgList",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "_list" : [{
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "fraction_PP_Run2_centralvalue",
+      "fTitle" : "Fraction #0: fraction_PP_Run2 PP_Run2_MC",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["Constant", "SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.456332529369972,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887098,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00179466572717858, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "n_PP_Run2_MC1",
+      "fTitle" : "n_{N}(PP_Run2_MC1)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["Constant", "SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887168,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [-1, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "scale_PP_Run2_21_centralvalue",
+      "fTitle" : "sigma2\/sigma1 ratio",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["Constant", "SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1.33871409019532,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887178,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00164383934548071, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "sigma_PP_Run2_MC1_centralvalue",
+      "fTitle" : "#sigma(PP_Run2_MC1)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["Constant", "SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.00214646507049632,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887188,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1.7344571157891e-6, 1, -1]
+    }],
+    "_ownCont" : true,
+    "_name" : "",
+    "_allRRV" : true
+  },
+  "_initPars" : {
+    "_typename" : "RooArgList",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "_list" : [{
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "B_PP_Run2_RD",
+      "fTitle" : "Yield for 'background' component\/Fit((PsiPBW)\u2731(PP_Run2_RD1))+((PsiPBW)\u2731(PP_Run2_RD2))_PP_Run2_RD",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 2112026.50368984,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887208,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1745.96863817402, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "S_PP_Run2_RD",
+      "fTitle" : "Yield for 'signal' component\/Fit((PsiPBW)\u2731(PP_Run2_RD1))+((PsiPBW)\u2731(PP_Run2_RD2))_PP_Run2_RD",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1634972.38884779,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887218,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1603.70722731455, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "fraction_PP_Run2",
+      "fTitle" : "Fraction #0: fraction_PP_Run2 PP_Run2_MC",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.456704758219684,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887228,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00179466572717858, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "gamma_PsiPBW",
+      "fTitle" : "#Gamma(PsiPBW)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 2.93036393826881e-4,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887238,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [-1, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "m0_PsiPBW",
+      "fTitle" : "#m_{0}(PsiPBW)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 3.68613098842722,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887239,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [2.38437580281944e-6, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "phi0Background__PP_Run2_RD",
+      "fTitle" : "#phi_{0}(Background__PP_Run2_RD)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.00932277768591573,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887248,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [6.63448790448735e-4, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "phi1Background__PP_Run2_RD",
+      "fTitle" : "#phi_{1}(Background__PP_Run2_RD)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.0224201011314583,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887258,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [3.1082711119227e-4, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "scale_PP_Run2_21",
+      "fTitle" : "sigma2\/sigma1 ratio",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1.33882992792725,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887259,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00164383934548071, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "scale_PP_Run2_RD",
+      "fTitle" : "Resolution scale-factor DATA\/MC",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1.03862647621949,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887268,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00120240491910893, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "sigma_PP_Run2_MC1",
+      "fTitle" : "#sigma(PP_Run2_MC1)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.00214652977505842,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887278,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1.7344571157891e-6, 1, -1]
+    }],
+    "_ownCont" : true,
+    "_name" : "",
+    "_allRRV" : true
+  },
+  "_finalPars" : {
+    "_typename" : "RooArgList",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "_list" : [{
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "B_PP_Run2_RD",
+      "fTitle" : "Yield for 'background' component\/Fit((PsiPBW)\u2731(PP_Run2_RD1))+((PsiPBW)\u2731(PP_Run2_RD2))_PP_Run2_RD",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 2112026.50368984,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887288,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1935.48058813745, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "S_PP_Run2_RD",
+      "fTitle" : "Yield for 'signal' component\/Fit((PsiPBW)\u2731(PP_Run2_RD1))+((PsiPBW)\u2731(PP_Run2_RD2))_PP_Run2_RD",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1634972.38884779,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887298,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1807.91882216423, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "fraction_PP_Run2",
+      "fTitle" : "Fraction #0: fraction_PP_Run2 PP_Run2_MC",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.456704758219684,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887308,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00170758024976451, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "gamma_PsiPBW",
+      "fTitle" : "#Gamma(PsiPBW)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 2.93036393826881e-4,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887318,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [8.42355265134622e-6, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "m0_PsiPBW",
+      "fTitle" : "#m_{0}(PsiPBW)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 3.68613098842722,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887319,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [2.4222600006284e-6, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "phi0Background__PP_Run2_RD",
+      "fTitle" : "#phi_{0}(Background__PP_Run2_RD)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.00932277768591573,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887328,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [6.91597553430142e-4, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "phi1Background__PP_Run2_RD",
+      "fTitle" : "#phi_{1}(Background__PP_Run2_RD)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.0224201011314583,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887338,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [3.11336775517441e-4, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "scale_PP_Run2_21",
+      "fTitle" : "sigma2\/sigma1 ratio",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1.33882992792725,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887348,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.0013577873604931, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "scale_PP_Run2_RD",
+      "fTitle" : "Resolution scale-factor DATA\/MC",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 1.03862647621949,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887358,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [0.00165796065520837, 1, -1]
+    }, {
+      "_typename" : "RooRealVar",
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "fName" : "sigma_PP_Run2_MC1",
+      "fTitle" : "#sigma(PP_Run2_MC1)",
+      "_serverList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientList" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListShape" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_clientListValue" : {
+        "_typename" : "RooSTLRefCountList<RooAbsArg>",
+        "_storage" : [],
+        "_refCount" : []
+      },
+      "_proxyList" : {
+        "_typename" : "RooRefArray",
+        "name" : "RooRefArray",
+        "arr" : []
+      },
+      "_boolAttrib" : ["SnapShot_ExtRefClone"],
+      "_stringAttrib" : [],
+      "_valueDirty" : true,
+      "_shapeDirty" : true,
+      "_operMode" : 0,
+      "_fast" : true,
+      "_plotMin" : 0,
+      "_plotMax" : 0,
+      "_plotBins" : 100,
+      "_value" : 0.00214652977505842,
+      "_unit" : "",
+      "_label" : "",
+      "_forceNumInt" : false,
+      "_specIntegratorConfig" : null,
+      "fUniqueID" : 0,
+      "fBits" : 0,
+      "_uuid" : {
+        "_typename" : "TUUID",
+        "fTimeLow" : 808887359,
+        "fTimeMid" : 53726,
+        "fTimeHiAndVersion" : 4592,
+        "fClockSeqHiAndReserved" : 144,
+        "fClockSeqLow" : 106,
+        "fNode" : [26, 25, 108, 141, 190, 239]
+      },
+      "_altBinning" : [], 
+      "_blob" : [1.51405756860876e-6, 1, -1]
+    }],
+    "_ownCont" : true,
+    "_name" : "",
+    "_allRRV" : true
+  },
+  "_CM" : {
+    "_typename" : "TMatrixTSym<double>",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "fNrows" : 10,
+    "fNcols" : 10,
+    "fRowLwb" : 0,
+    "fColLwb" : 0,
+    "fNelems" : 100,
+    "fNrowIndex" : 0,
+    "fTol" : 2.22044604925031e-16, 
+    "_blob" : [[1, -0.466917655357235, 0.0082827538739116, -0.434993744525193, -0.00172877783382671, 0.390228659038983, -0.0191012225954955, -0.0535817588912586, 0.138270206076739, 0.0478014468333133], [1, -0.00886140718607927, 0.465652308854686, 0.00186171876173087, -0.417723643883424, 0.0204054043587219, 0.0573553267099537, -0.148020191922343, -0.0511665500326962], [1, 0.0141842684784255, 0.00776944739263519, 0.0299393131309628, 0.0316568093146032, 0.0378084484833598, -0.0807826949778449, 0.475285572397987], [1, 0.00271784793376333, -0.290565898619235, 0.0450098667863117, 0.00578269429421988, -0.702185816463407, -0.0148197964585382], [1, -0.00122145483130842, -0.0451770147795178, 0.0194264477208291, -0.00590698358113028, -0.0100562978520539], [1, -0.00440541244561326, -0.0411255003589919, 0.0149331037499706, 0.0461622728426698], [1, 0.0172435951730046, -0.0545078591443324, 0.00147393015892709], [1, 0.00375164392724899, -0.740884800371449], [1, -0.10493709597371], [1]]
+  },
+  "_VM" : {
+    "_typename" : "TMatrixTSym<double>",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "fNrows" : 10,
+    "fNcols" : 10,
+    "fRowLwb" : 0,
+    "fColLwb" : 0,
+    "fNelems" : 100,
+    "fNrowIndex" : 0,
+    "fTol" : 2.22044604925031e-16, 
+    "_blob" : [[3746085.10705688, -1633834.42400357, 0.0273744056895633, -0.00709197386142724, -8.10492056947268e-6, 0.522349796354292, -0.0115101347701758, -0.140811312731006, 0.44370226960848, 1.40078747637187e-4], [3268570.46753568, -0.0273566391764861, 0.00709146529173458, 8.1529308583596e-6, -0.522301691411598, 0.0114856229365238, 0.14079409666347, -0.443684349138638, -1.4005784825051e-4], [2.91583030938583e-6, 2.04024987882591e-10, 3.21360142310351e-11, 3.53570810275953e-8, 1.68297895927943e-8, 8.76600553395289e-8, -2.28703958010138e-7, 1.22879134223399e-9], [7.09562392700019e-11, 5.54550634154143e-14, -1.69275219775208e-9, 1.18041153695307e-10, 6.61389490948918e-11, -9.80667014650496e-9, -1.8900788492321e-13], [5.8673435106443e-12, -2.0462166657809e-12, -3.40697314939252e-11, 6.38919161256546e-11, -2.37225156326586e-11, -3.68808799266344e-14], [4.78307175910559e-7, -9.48572316307505e-10, -3.86185892408026e-8, 1.71229169737092e-8, 4.83373703665642e-11], [9.69305877895973e-8, 7.28937013478697e-9, -2.81360915413762e-8, 6.94783853391564e-13], [1.84358651631481e-6, 8.44554332190181e-9, -1.52308743448302e-9], [2.74883353421897e-6, -2.63418122541204e-10], [2.29237032106146e-12]]
+  },
+  "_GC" : {
+    "_typename" : "TVectorT<double>",
+    "fUniqueID" : 0,
+    "fBits" : 0,
+    "fNrows" : 10,
+    "fRowLwb" : 0,
+    "fElements" : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  },
+  "_statusHistory" : [{
+    "_typename" : "pair<string,int>",
+    "first" : "MINIMIZE",
+    "second" : 0
+  }, {
+    "_typename" : "pair<string,int>",
+    "first" : "HESSE",
+    "second" : 0
+  }, {
+    "_typename" : "pair<string,int>",
+    "first" : "HESSE",
+    "second" : 0
+  }]
+}
